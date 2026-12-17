@@ -399,7 +399,7 @@ $('#gateArt').innerHTML=`<img src="${IM.altar}" alt="" style="width:100%;border-
 $('#heroDeity').innerHTML=HERO_IMG?`<img src="${HERO_IMG}" alt="Lord Venkateswara" style="width:100%;display:block">`:ART.deity();
 $('#heroBg').innerHTML=ART.gopuram();
 $('#lotusTop').innerHTML=lotusSmall();$('#lotusBot').innerHTML=lotusSmall();
-const PM={gopuram:IM.altar,lotus:'assets/flowers.jpg',deepa:'assets/shubham-bhuyath-lord.jpg'};
+const PM={gopuram:IM.altar,lotus:'assets/flowers.jpg',deepa:'assets/shubham-bhuyath.jpeg'};
 $$('[data-art]').forEach(e=>e.innerHTML=PM[e.dataset.art]
  ?`<img src="${PM[e.dataset.art]}" alt="" style="width:100%;height:100%;object-fit:cover">`
  :ART[e.dataset.art]?.()||'');
