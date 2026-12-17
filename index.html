@@ -29,7 +29,10 @@ section{position:relative;padding:clamp(4rem,10vw,8rem) 1.25rem;overflow:hidden}
 #gate.open{opacity:0;transform:scale(1.25);pointer-events:none}
 #gate svg{width:min(220px,50vw)}
 .btn{font:inherit;cursor:pointer;border:1.5px solid var(--gold);background:linear-gradient(180deg,#7a1218,#4a0b10);color:var(--ivory);padding:.8rem 2rem;border-radius:999px;font-size:1.05rem;box-shadow:0 0 30px #d9ad4f44;transition:.3s}
+#openBtn{animation:inviteNudge 1.8s ease-in-out infinite}
+@keyframes inviteNudge{0%,100%{transform:translateY(0);box-shadow:0 0 24px #d9ad4f44}50%{transform:translateY(-6px);box-shadow:0 0 38px #d9ad4f99}}
 .btn:hover,.btn:focus-visible{background:var(--gold);color:var(--deep);outline:none}
+@media(prefers-reduced-motion:reduce){#openBtn{animation:none}}
 /* nav */
 header{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:calc(.7rem + env(safe-area-inset-top,0px)) 1.2rem .7rem;background:linear-gradient(#2a0509ee,#2a050900);}
 header b{color:var(--gold);font-size:1rem}
