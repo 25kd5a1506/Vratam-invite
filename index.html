@@ -88,6 +88,9 @@ h1.t{font-size:clamp(2.6rem,9vw,6rem);font-weight:900;line-height:1.3}
 #lb #lbc{position:absolute;bottom:1rem;left:0;right:0;text-align:center;color:var(--gold)}
 /* blessing */
 #bless{min-height:80vh;display:flex;align-items:center;text-align:center;background:radial-gradient(circle at 50% 100%,#8a1a1d,#2a0509 70%)}
+#prasadam{background:radial-gradient(ellipse at 50% 0,#641218,#2a0509 72%);text-align:center}
+#prasadam .prasadam-card{max-width:760px;margin:2rem auto 0;padding:clamp(1.5rem,5vw,3rem);border:1px solid rgba(217,173,79,.65);border-radius:18px;background:linear-gradient(135deg,rgba(217,173,79,.08),rgba(29,3,6,.72));box-shadow:0 18px 50px rgba(0,0,0,.24),inset 0 0 28px rgba(217,173,79,.06)}
+#prasadam .prasadam-card p{font-size:clamp(1.2rem,3vw,1.8rem);font-weight:700}
 footer{padding:2.5rem 1rem 5rem;text-align:center;background:#150204;color:#e9c97c;border-top:1px solid #d9ad4f55}
 /* floating */
 #fab{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:60;display:flex;flex-direction:column;gap:.6rem}
@@ -290,7 +293,7 @@ h1.t::after{
 <header>
   <b>సప్త శనివారాల వ్రతం</b>
   <button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
-  <nav id="nav"><a href="#invite">ఆహ్వానం</a><a href="#vratam">వ్రతం</a><a href="#details">వివరాలు</a><a href="#gallery">గ్యాలరీ</a><a href="#bless">ఆశీస్సులు</a></nav>
+  <nav id="nav"><a href="#invite">ఆహ్వానం</a><a href="#vratam">వ్రతం</a><a href="#details">వివరాలు</a><a href="#prasadam">ప్రసాదం</a><a href="#gallery">గ్యాలరీ</a><a href="#bless">ఆశీస్సులు</a></nav>
 </header>
 
 <section id="hero">
@@ -336,6 +339,16 @@ h1.t::after{
     <div class="cards">
       <div class="card rv"><h3 class="en">Date</h3><div class="big gold">19-12-2026</div><div>శనివారం</div></div>
       <div class="card rv d1"><h3 class="en">Pooja</h3><p style="margin-top:.8rem">శనివారం రోజూ ఉదయం పూజా కార్యక్రమం జరుగును.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="prasadam">
+  <div class="wrap">
+    <div class="en rv">Bhojana Ahvanam</div>
+    <h2 class="gold rv d1" style="font-size:clamp(1.8rem,5vw,3rem);font-weight:900">భోజన ఆహ్వానం</h2>
+    <div class="prasadam-card rv d1">
+      <p class="gold">పూజా కార్యక్రమం అనంతరం భోజన ప్రసాద వితరణ కార్యక్రమం జరుగును.</p>
     </div>
   </div>
 </section>
